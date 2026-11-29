@@ -358,3 +358,5 @@ aa1992 | N/A |
 | 175 | 6. Zigzag Conversion | LeetCode | String | Medium | C++ |
 
 | 176 | 7. Reverse Integer | LeetCode | Math | Medium | C++ |
+
+| 177 | 16. 3Sum Closest | LeetCode | Array | Medium | Python |
