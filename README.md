@@ -360,3 +360,5 @@ aa1992 | N/A |
 | 176 | 7. Reverse Integer | LeetCode | Math | Medium | C++ |
 
 | 177 | 16. 3Sum Closest | LeetCode | Array | Medium | Python |
+
+| 178 | 31. Next Permutation | LeetCode | Array | Medium | Python |
