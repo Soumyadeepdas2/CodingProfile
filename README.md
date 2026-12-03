@@ -362,3 +362,5 @@ aa1992 | N/A |
 | 177 | 16. 3Sum Closest | LeetCode | Array | Medium | Python |
 
 | 178 | 31. Next Permutation | LeetCode | Array | Medium | Python |
+
+| 179 | 25. Reverse Nodes in k-Group | LeetCode | Linked List | Hard | C++ |
