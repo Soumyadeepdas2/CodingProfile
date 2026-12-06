@@ -364,3 +364,5 @@ aa1992 | N/A |
 | 178 | 31. Next Permutation | LeetCode | Array | Medium | Python |
 
 | 179 | 25. Reverse Nodes in k-Group | LeetCode | Linked List | Hard | C++ |
+
+| 180 | 2097. Valid Arrangement of Pairs | LeetCode | Array | Hard | C++ |
