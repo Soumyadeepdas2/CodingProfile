@@ -370,3 +370,5 @@ aa1992 | N/A |
 | 181 | GFG. Ancestor Nodes in DAG | GeeksforGeeks | Graph | N/A | C++ |
 
 | 182 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | String | Medium | C++ |
+
+| 183 | GFG. Shortest Path with at most k Nodes | GeeksforGeeks | Graph | N/A | C++ |
