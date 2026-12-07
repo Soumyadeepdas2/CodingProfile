@@ -368,3 +368,5 @@ aa1992 | N/A |
 | 180 | 2097. Valid Arrangement of Pairs | LeetCode | Array | Hard | C++ |
 
 | 181 | GFG. Ancestor Nodes in DAG | GeeksforGeeks | Graph | N/A | C++ |
+
+| 182 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | String | Medium | C++ |
