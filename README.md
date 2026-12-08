@@ -372,3 +372,5 @@ aa1992 | N/A |
 | 182 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | String | Medium | C++ |
 
 | 183 | GFG. Shortest Path with at most k Nodes | GeeksforGeeks | Graph | N/A | C++ |
+
+| 184 | 2256. Minimum Average Difference | LeetCode | Array | Medium | C++ |
