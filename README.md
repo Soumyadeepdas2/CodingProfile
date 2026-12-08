@@ -374,3 +374,5 @@ aa1992 | N/A |
 | 183 | GFG. Shortest Path with at most k Nodes | GeeksforGeeks | Graph | N/A | C++ |
 
 | 184 | 2256. Minimum Average Difference | LeetCode | Array | Medium | C++ |
+
+| 185 | 112. Path Sum | LeetCode | Tree | Easy | C++ |
