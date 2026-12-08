@@ -376,3 +376,5 @@ aa1992 | N/A |
 | 184 | 2256. Minimum Average Difference | LeetCode | Array | Medium | C++ |
 
 | 185 | 112. Path Sum | LeetCode | Tree | Easy | C++ |
+
+| 186 | GFG. Minimum Spanning Tree | GeeksforGeeks | Greedy | N/A | C++ |
