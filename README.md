@@ -378,3 +378,5 @@ aa1992 | N/A |
 | 185 | 112. Path Sum | LeetCode | Tree | Easy | C++ |
 
 | 186 | GFG. Minimum Spanning Tree | GeeksforGeeks | Greedy | N/A | C++ |
+
+| 187 | 2301. Match Substring After Replacement | LeetCode | Array | Hard | C++ |
