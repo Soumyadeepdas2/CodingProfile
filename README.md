@@ -380,3 +380,5 @@ aa1992 | N/A |
 | 186 | GFG. Minimum Spanning Tree | GeeksforGeeks | Greedy | N/A | C++ |
 
 | 187 | 2301. Match Substring After Replacement | LeetCode | Array | Hard | C++ |
+
+| 188 | GFG. Undirected Graph Cycle | GeeksforGeeks | DFS | N/A | C++ |
