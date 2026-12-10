@@ -382,3 +382,5 @@ aa1992 | N/A |
 | 187 | 2301. Match Substring After Replacement | LeetCode | Array | Hard | C++ |
 
 | 188 | GFG. Undirected Graph Cycle | GeeksforGeeks | DFS | N/A | C++ |
+
+| 189 | GFG. Bipartite Graph | GeeksforGeeks | DFS | N/A | C++ |
