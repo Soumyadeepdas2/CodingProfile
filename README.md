@@ -384,3 +384,5 @@ aa1992 | N/A |
 | 188 | GFG. Undirected Graph Cycle | GeeksforGeeks | DFS | N/A | C++ |
 
 | 189 | GFG. Bipartite Graph | GeeksforGeeks | DFS | N/A | C++ |
+
+| 190 | 3983. Subsequence After One Replacement | LeetCode | Two Pointers | Medium | C++ |
