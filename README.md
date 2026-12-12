@@ -386,3 +386,5 @@ aa1992 | N/A |
 | 189 | GFG. Bipartite Graph | GeeksforGeeks | DFS | N/A | C++ |
 
 | 190 | 3983. Subsequence After One Replacement | LeetCode | Two Pointers | Medium | C++ |
+
+| 191 | 3732. Maximum Product of Three Elements After One Replacement | LeetCode | Array | Medium | C++ |
