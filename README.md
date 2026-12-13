@@ -388,3 +388,5 @@ aa1992 | N/A |
 | 190 | 3983. Subsequence After One Replacement | LeetCode | Two Pointers | Medium | C++ |
 
 | 191 | 3732. Maximum Product of Three Elements After One Replacement | LeetCode | Array | Medium | C++ |
+
+| 192 | 1844. Replace All Digits with Characters | LeetCode | String | Easy | C++ |
