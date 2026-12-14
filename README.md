@@ -390,3 +390,5 @@ aa1992 | N/A |
 | 191 | 3732. Maximum Product of Three Elements After One Replacement | LeetCode | Array | Medium | C++ |
 
 | 192 | 1844. Replace All Digits with Characters | LeetCode | String | Easy | C++ |
+
+| 193 | GFG. Count Strongly Connected Components | GeeksforGeeks | Graph | N/A | C++ |
