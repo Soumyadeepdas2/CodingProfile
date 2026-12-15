@@ -392,3 +392,5 @@ aa1992 | N/A |
 | 192 | 1844. Replace All Digits with Characters | LeetCode | String | Easy | C++ |
 
 | 193 | GFG. Count Strongly Connected Components | GeeksforGeeks | Graph | N/A | C++ |
+
+| 194 | 10. Regular Expression Matching | LeetCode | String | Hard | C++ |
