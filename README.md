@@ -394,3 +394,5 @@ aa1992 | N/A |
 | 193 | GFG. Count Strongly Connected Components | GeeksforGeeks | Graph | N/A | C++ |
 
 | 194 | 10. Regular Expression Matching | LeetCode | String | Hard | C++ |
+
+| 195 | GFG. Graph is Tree or Not | GeeksforGeeks | DFS | N/A | C++ |
