@@ -396,3 +396,5 @@ aa1992 | N/A |
 | 194 | 10. Regular Expression Matching | LeetCode | String | Hard | C++ |
 
 | 195 | GFG. Graph is Tree or Not | GeeksforGeeks | DFS | N/A | C++ |
+
+| 196 | 1915. Number of Wonderful Substrings | LeetCode | Hash Table | Medium | C++ |
