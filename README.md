@@ -398,3 +398,5 @@ aa1992 | N/A |
 | 195 | GFG. Graph is Tree or Not | GeeksforGeeks | DFS | N/A | C++ |
 
 | 196 | 1915. Number of Wonderful Substrings | LeetCode | Hash Table | Medium | C++ |
+
+| 197 | 278. First Bad Version | LeetCode | Binary Search | Easy | C++ |
